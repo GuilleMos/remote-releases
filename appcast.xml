@@ -3,11 +3,11 @@
   <channel>
     <title>Remotio</title>
     <item>
-      <title>Remotio 0.33.6</title>
-      <sparkle:version>3306</sparkle:version>
-      <sparkle:shortVersionString>0.33.6</sparkle:shortVersionString>
+      <title>Remotio 0.33.7</title>
+      <sparkle:version>3307</sparkle:version>
+      <sparkle:shortVersionString>0.33.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/GuilleMos/remote-releases/releases/download/v0.33.6/Remotio.dmg" sparkle:edSignature="Uz+vvSqPS0x/bkk5AuYH3EYWE3Q3PBHLtuzW6q5+2vLnYIRb9EKZCAjyGIQ+r7HbicZ+QNuDe92kpVf/2wY7BA==" length="11922337" type="application/octet-stream"/>
+      <enclosure url="https://github.com/GuilleMos/remote-releases/releases/download/v0.33.7/Remotio.dmg" sparkle:edSignature="j9uYShEdAYm/u3wfjlRI8va0rwkOP0bi3PkJLgIaG5IIRPRNyn3l1G0+gdNzhFe1cuOLMi1mMxHPwsTJL2IyBw==" length="12041206" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
